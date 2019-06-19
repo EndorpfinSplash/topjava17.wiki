@@ -22,5 +22,6 @@ http://localhost:8080/app1/
 
 Томкат менеджер: http://localhost:8080/manager
 Чтобы заходить в менеджер в TOMCAT_HOME\conf\tomcat-users.xml нужно добавить
+
 `<user username="tomcat" password="tomcat" roles="tomcat,manager-gui,admin-gui"/>`
 
